@@ -97,6 +97,11 @@
             bindings = <&kp LG(V)>;
             key-positions = <42 33>;
         };
+
+        mac_languege {
+            bindings = <&kp LC(SPACE)>;
+            key-positions = <30 25>;
+        };
     };
 
     macros {
@@ -131,10 +136,10 @@
 
         default_layer {
             bindings = <
-&kp Q                 &kp L             &kp U         &kp COMMA     &kp PERIOD                                            &kp F                    &kp W  &kp R  &kp Y  &kp P
-&kp E                 &kp I             &kp A         &kp O         &kp MINUS    &kp PIPE                  &kp APOS       &kp K                    &kp T  &kp N  &kp S  &lt 5 H
-&mt LEFT_SHIFT Z      &kp X             &kp C         &kp V         &kp SLASH    &tog 7                    &kp SEMICOLON  &kp G                    &kp D  &kp M  &kp J  &kp B
-&mt LEFT_SHIFT GRAVE  &kp LEFT_CONTROL  &kp LEFT_GUI  &kp LEFT_ALT  &lt 1 SPACE  &lt_to_layer_0 2 TAB      &kp BACKSPACE  &mt RIGHT_CONTROL ENTER                       &kp DELETE
+&kp Q                 &kp L             &kp U         &kp COMMA     &kp PERIOD                                            &kp F               &kp W  &kp R  &kp Y  &kp P
+&kp E                 &kp I             &kp A         &kp O         &kp MINUS    &kp PIPE                  &kp APOS       &kp K               &kp T  &kp N  &kp S  &lt 5 H
+&mt LEFT_SHIFT Z      &kp X             &kp C         &kp V         &kp SLASH    &tog 7                    &kp SEMICOLON  &kp G               &kp D  &kp M  &kp J  &kp B
+&mt LEFT_SHIFT GRAVE  &kp LEFT_CONTROL  &kp LEFT_GUI  &kp LEFT_ALT  &lt 1 SPACE  &lt_to_layer_0 2 TAB      &kp BACKSPACE  &mt LEFT_GUI ENTER                       &kp DELETE
             >;
 
             sensor-bindings = <&inc_dec_kp LC(MINUS) LC(PLUS)>;
